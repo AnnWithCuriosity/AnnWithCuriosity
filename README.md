@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Ann 👋
 
-<!--
-**AnnWithCuriosity/AnnWithCuriosity** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Exploring computational cognitive neuroscience and neurotechnology through statistical modeling, experimental research, and EEG analysis.
 
-Here are some ideas to get you started:
+## Research interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Brain-computer interfaces and neural decoding
+- Computational models of cognition
+- Metacognition and behavioral adaptation
+- Predictive processing and active inference
+
+## Central research question
+
+How do humans monitor their own cognitive states and adapt their behavior, and how can neurotechnology support this process?
+
+## Research projects
+
+| Project | Status |
+| --- | --- |
+| EEG representation learning (UBM-EEG) | Initial pipeline tested |
+| Computational modeling of cognition | Exploratory simulations |
+| Metacognition and decision-making | Planned |
+| Neurotechnology and brain-computer interfaces | Planned |
+
+## Background
+
+Applied Statistics · Neuroscience Research Experience
+
+Python · R · MATLAB · SPSS · EEG · fMRI
+
+## Research journal
+
+This portfolio documents my ongoing learning, experiments, reproducible analyses, research questions, and reflections.
