@@ -17,7 +17,6 @@ How do humans monitor their own cognitive states and adapt their behavior, and h
 
 | Project | Status |
 | --- | --- |
-| EEG representation learning (UBM-EEG) | Initial pipeline tested |
 | Computational modeling of cognition | Exploratory simulations |
 | Metacognition and decision-making | Planned |
 | Neurotechnology and brain-computer interfaces | Planned |
