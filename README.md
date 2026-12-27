@@ -1,32 +1,24 @@
-# Hi, I'm Ann 👋
+# Hi, I'm Ann.
 
-Exploring computational cognitive neuroscience and neurotechnology through statistical modeling, experimental research, and EEG analysis.
+With a background in Applied Statistics and neuroscience research, I am exploring how the human brain generates cognition, how cognitive processes can be modeled computationally, and how neurotechnology can help us understand and interact with the brain.
 
-## Research interests
+## Research Interests
 
-- Brain-computer interfaces and neural decoding
-- Computational models of cognition
-- Metacognition and behavioral adaptation
-- Predictive processing and active inference
+- Computational Cognitive Neuroscience
+- Cognitive Mechanisms and Decision-Making
+- Brain-Computer Interfaces and Neurotechnology
 
-## Central research question
+## Research Portfolio
 
-How do humans monitor their own cognitive states and adapt their behavior, and how can neurotechnology support this process?
+This space documents my ongoing research journey, including:
 
-## Research projects
+- Computational models and cognitive simulations
+- Reproducible experiments and data analyses
+- Research questions and methodological explorations
+- Research progress, findings, and reflections
 
-| Project | Status |
-| --- | --- |
-| Computational modeling of cognition | Exploratory simulations |
-| Metacognition and decision-making | Planned |
-| Neurotechnology and brain-computer interfaces | Planned |
+## Research Approach
 
-## Background
+From theoretical questions to testable hypotheses, computational models, and empirical evidence.
 
-Applied Statistics · Neuroscience Research Experience
-
-Python · R · MATLAB · SPSS · EEG · fMRI
-
-## Research journal
-
-This portfolio documents my ongoing learning, experiments, reproducible analyses, research questions, and reflections.
+I am particularly interested in bridging our understanding of human cognition with practical applications of neuroscience and technology.
